@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MA80343: Calculus and Differential Equations — Assignment 1 Solutions</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+  :root{--ink:#1d2733;--muted:#5b6b7d;--line:#e3e9ef;--accent:#1e5a9e;--accent-soft:#eef4fb;--paper:#f7f9fb;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+  .page{max-width:960px;margin:0 auto;padding:40px 24px 80px}
+  header.doc-head{background:linear-gradient(135deg,#14365f,#1e5a9e);color:#fff;border-radius:12px;padding:36px 32px;margin-bottom:32px}
+  header.doc-head .course{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:8px}
+  header.doc-head h1{margin:0 0 6px;font-size:30px;line-height:1.25}
+  header.doc-head p{margin:4px 0;font-size:14px;opacity:.92}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+  .meta span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:600}
+  .export-btn{margin-left:auto;background:#fff;color:#14365f;border:none;border-radius:8px;padding:9px 18px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .15s,transform .15s}
+  .export-btn:hover{background:#e8f0fa;transform:translateY(-1px)}
+  .export-btn i{font-style:normal}
+  @media(max-width:640px){.export-btn{margin-left:0}}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:28px}
+  nav.toc h2{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 10px}
+  nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px}
+  nav.toc li{margin:3px 0;font-size:13.5px}
+  nav.toc a{color:var(--accent);text-decoration:none}
+  nav.toc a:hover{text-decoration:underline}
+  section.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px 28px;margin-bottom:20px;scroll-margin-top:16px}
+  section.q h2{font-size:19px;margin:0 0 4px;color:var(--accent);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  section.q h2 .tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px}
+  section.q h2 .tag.even{background:#fdf3e3;color:#a06a12}
+  section.q h3{font-size:15.5px;margin:22px 0 6px;color:var(--ink)}
+  .problem{background:#f4f7fa;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:12px 16px;margin:14px 0;font-size:14.5px}
+  .problem .lbl{font-weight:800;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+  .solution{margin:14px 0}
+  .solution>.lbl{font-weight:800;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#2f7d54;display:block;margin-bottom:6px}
+  .ans{display:inline-block;background:#e8f6ee;border:1px solid #bfe3cd;border-radius:6px;padding:2px 10px;margin:6px 0}
+  table.sign{border-collapse:collapse;margin:14px auto;font-size:13px}
+  table.sign th,table.sign td{border:1px solid var(--line);padding:6px 12px;text-align:center}
+  table.sign th{background:#f0f4f8;font-size:12px}
+  pre.code{background:#152235;color:#e8eef7;border-radius:8px;padding:16px 18px;overflow-x:auto;font-size:13px;line-height:1.6}
+  pre.code code{font-family:"Cascadia Code",Consolas,monospace}
+  .note{font-size:13px;color:var(--muted);font-style:italic}
+  ul.tight{margin:6px 0;padding-left:22px}
+  ul.tight li{margin:3px 0}
+  .katex-display{margin:10px 0;overflow-x:auto;overflow-y:hidden;padding:2px 0}
+  @media(max-width:640px){nav.toc ol{columns:1}.page{padding:20px 14px 60px}section.q{padding:18px 16px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="doc-head">
+  <div class="course">MA80343 · Calculus and Differential Equations</div>
+  <h1>Assignment 1 — Complete Solutions</h1>
+  <p>All Groups and Even Groups</p>
+  <div class="meta">
+    <span>Questions: Q1, Q2, Q3, Q5, Q6, Q8, Q9, Q11, Q12, Q14, Q16, Q18, Q20, Q21, Q22, Q24, Q26, Q28, Q29, Q31</span>
+    <span>Submission: Tuesday, 05/01/2027</span>
+    <a class="export-btn" href="/api/advanced/digital-export/calculus?format=docx" download="MA80343_Assignment_1_Solutions.docx" title="Download as Word document with editable equations"><i>&#8681;</i> Export as Word (.docx)</a>
+  </div>
+</header>
+
+<nav class="toc">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#q1">Q1 — Derivative of an inverse function</a></li>
+    <li><a href="#q2">Q2 — Limit at infinity</a></li>
+    <li><a href="#q3">Q3 — Composite of a piecewise function</a></li>
+    <li><a href="#q5">Q5 — Domain and range</a></li>
+    <li><a href="#q6">Q6 — Compositions of functions</a></li>
+    <li><a href="#q8">Q8 — One-one function and inverse</a></li>
+    <li><a href="#q9">Q9 — Derivative from first principles</a></li>
+    <li><a href="#q11">Q11 — Differentiation</a></li>
+    <li><a href="#q12">Q12 — Implicit differentiation</a></li>
+    <li><a href="#q14">Q14 — Logarithmic differentiation</a></li>
+    <li><a href="#q16">Q16 — Parametric derivative $dy/dz$</a></li>
+    <li><a href="#q18">Q18 — Rolle's theorem</a></li>
+    <li><a href="#q20">Q20 — Limits</a></li>
+    <li><a href="#q21">Q21 — Max/min on a closed interval</a></li>
+    <li><a href="#q22">Q22 — Curve sketching: $4x/(x^2+1)$</a></li>
+    <li><a href="#q24">Q24 — Minimum of $x^x$</a></li>
+    <li><a href="#q26">Q26 — Trigonometric limit</a></li>
+    <li><a href="#q28">Q28 — Angle between curves</a></li>
+    <li><a href="#q29">Q29 — Tangent to a parametric curve</a></li>
+    <li><a href="#q31">Q31 — Optimization and bisection</a></li>
+  </ol>
+</nav>
+
+<!-- ===================== QUESTION 1 ===================== -->
+<section class="q" id="q1">
+<h2>Question 1 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Suppose $f$ is a one-to-one differentiable function and its inverse $f^{-1}$ is also differentiable. Use implicit differentiation to show that
+$$(f^{-1})'(x)=\frac{1}{f'\!\bigl[f^{-1}(x)\bigr]},$$
+provided the denominator is not zero.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Let $y=f^{-1}(x)$. Then $f(y)=x$. Differentiating both sides with respect to $x$ by the chain rule (implicit differentiation):
+$$\frac{d}{dx}\bigl[f(y)\bigr]=\frac{d}{dx}(x),$$
+$$f'(y)\cdot\frac{dy}{dx}=1 \quad\Longrightarrow\quad \frac{dy}{dx}=\frac{1}{f'(y)}.$$
+Since $y=f^{-1}(x)$,
+$$\boxed{(f^{-1})'(x)=\frac{1}{f'\!\bigl[f^{-1}(x)\bigr]}},\qquad f'\!\bigl[f^{-1}(x)\bigr]\neq 0.$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 2 ===================== -->
+<section class="q" id="q2">
+<h2>Question 2 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Find $\displaystyle\lim_{x\to\infty}(1+2x)^{\frac{1}{3x}}$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Let $L=\displaystyle\lim_{x\to\infty}(1+2x)^{\frac{1}{3x}}$. Taking natural logarithms,
+$$\ln L=\lim_{x\to\infty}\frac{\ln(1+2x)}{3x}.$$
+This has the indeterminate form $\frac{\infty}{\infty}$, so by L'H\^opital's rule,
+$$\ln L=\lim_{x\to\infty}\frac{\dfrac{2}{1+2x}}{3}=\lim_{x\to\infty}\frac{2}{3(1+2x)}=0.$$
+Hence $L=e^{0}=1$:
+$$\boxed{\lim_{x\to\infty}(1+2x)^{\frac{1}{3x}}=1}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 3 ===================== -->
+<section class="q" id="q3">
+<h2>Question 3 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Find $g(x)=f[f(x)]=(f\circ f)(x)$, where
+$$f(x)=\begin{cases}x+1, & x&lt;0,\\[2pt] x^{2}+1, & x\ge 0.\end{cases}$$
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+<p><strong>Case 1: $x&lt;0$.</strong> Then $f(x)=x+1$.</p>
+<ul class="tight">
+  <li>If $x&lt;-1$, then $f(x)=x+1&lt;0$, so the second application uses the first branch:
+    $$g(x)=f(x+1)=(x+1)+1=x+2.$$
+  </li>
+  <li>If $-1\le x&lt;0$, then $f(x)=x+1\ge 0$, so the second application uses the second branch:
+    $$g(x)=f(x+1)=(x+1)^{2}+1=x^{2}+2x+2.$$
+  </li>
+</ul>
+<p><strong>Case 2: $x\ge 0$.</strong> Then $f(x)=x^{2}+1\ge 1&gt;0$, so the second application again uses the second branch:
+$$g(x)=f(x^{2}+1)=(x^{2}+1)^{2}+1=x^{4}+2x^{2}+2.$$
+</p>
+<p>Combining the cases,
+$$\boxed{g(x)=\begin{cases}x+2, & x&lt;-1,\\[4pt] x^{2}+2x+2, & -1\le x&lt;0,\\[4pt] x^{4}+2x^{2}+2, & x\ge 0.\end{cases}}$$ <span class="ans">$\blacksquare$</span>
+</p>
+</div>
+</section>
+
+<!-- ===================== QUESTION 5 ===================== -->
+<section class="q" id="q5">
+<h2>Question 5 <span class="tag">All Groups</span></h2>
+<p>Find the domain and range of each of the following.</p>
+
+<h3>(a) $y=\sin^{2}x+\cos^{4}x$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+<strong>Domain.</strong> Both $\sin x$ and $\cos x$ are defined for all real $x$, so
+$$\text{Domain}=\mathbb{R}.$$
+<strong>Range.</strong> Let $s=\sin^{2}x\in[0,1]$. Then $\cos^{2}x=1-s$ and
+$$y=s+(1-s)^{2}=s^{2}-s+1=\Bigl(s-\tfrac12\Bigr)^{2}+\tfrac34.$$
+On $s\in[0,1]$ this quadratic attains its minimum $\dfrac34$ at $s=\dfrac12$ and its maximum $1$ at $s=0$ or $s=1$.
+$$\boxed{\text{Domain}=\mathbb{R},\qquad \text{Range}=\Bigl[\tfrac34,\,1\Bigr]}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(b) $y=3\sin\sqrt{\dfrac{\pi^{2}}{16}-x^{2}}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+<strong>Domain.</strong> The square root requires $\dfrac{\pi^{2}}{16}-x^{2}\ge 0$, i.e. $|x|\le\dfrac{\pi}{4}$:
+$$\boxed{\text{Domain}=\Bigl[-\tfrac{\pi}{4},\,\tfrac{\pi}{4}\Bigr]}$$
+<strong>Range.</strong> As $x$ ranges over the domain, $u=\sqrt{\dfrac{\pi^{2}}{16}-x^{2}}$ ranges over $\Bigl[0,\dfrac{\pi}{4}\Bigr]$. Since $\sin u$ is increasing on this interval,
+$$0\le\sin u\le\sin\frac{\pi}{4}=\frac{\sqrt{2}}{2},$$
+so
+$$\boxed{\text{Range}=\Bigl[0,\,\dfrac{3\sqrt{2}}{2}\Bigr]}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(c) $f(x)=\dfrac{x^{2}-3x-2}{x^{2}+x-6}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+<strong>Domain.</strong> The denominator factors as $x^{2}+x-6=(x+3)(x-2)\neq 0$, so
+$$\boxed{\text{Domain}=\mathbb{R}\setminus\{-3,\,2\}}$$
+<strong>Range.</strong> Set $y=\dfrac{x^{2}-3x-2}{x^{2}+x-6}$. Clearing the denominator,
+$$y(x^{2}+x-6)=x^{2}-3x-2 \quad\Longrightarrow\quad (y-1)x^{2}+(y+3)x+(2-6y)=0.$$
+For $y=1$ this reduces to $4x-4=0$, giving $x=1$, which is admissible; hence $1$ is in the range.
+
+For $y\neq 1$, the equation is quadratic in $x$, and a real solution exists iff its discriminant is non-negative:
+$$\Delta=(y+3)^{2}-4(y-1)(2-6y)\ge 0,$$
+$$y^{2}+6y+9-4(-6y^{2}+8y-2)\ge 0,$$
+$$25y^{2}-26y+17\ge 0.$$
+The discriminant of this quadratic in $y$ is $(-26)^{2}-4(25)(17)=676-1700=-1024&lt;0$, so $25y^{2}-26y+17&gt;0$ for every real $y$. Every real value is therefore attained (including $y=1$).
+$$\boxed{\text{Range}=\mathbb{R}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 6 ===================== -->
+<section class="q" id="q6">
+<h2>Question 6 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Let $f:[0,1]\to[0,1]$, $f(x)=\dfrac{1-x}{1+x}$, and $g:[0,1]\to[0,1]$, $g(x)=4x(1-x)$. Determine $f\circ g$ and $g\circ f$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+$$(f\circ g)(x)=f(g(x))=\frac{1-g(x)}{1+g(x)}=\frac{1-4x(1-x)}{1+4x(1-x)}=\frac{1-4x+4x^{2}}{1+4x-4x^{2}},$$
+$$\boxed{(f\circ g)(x)=\frac{(2x-1)^{2}}{1+4x-4x^{2}}},\qquad x\in[0,1].$$
+Next,
+$$1-f(x)=1-\frac{1-x}{1+x}=\frac{2x}{1+x},$$
+$$(g\circ f)(x)=4f(x)\bigl(1-f(x)\bigr)=4\cdot\frac{1-x}{1+x}\cdot\frac{2x}{1+x}=\frac{8x(1-x)}{(1+x)^{2}},$$
+$$\boxed{(g\circ f)(x)=\frac{8x(1-x)}{(1+x)^{2}}},\qquad x\in[0,1].$$
+Both compositions map $[0,1]$ into $[0,1]$. <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 8 ===================== -->
+<section class="q" id="q8">
+<h2>Question 8 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+$f(x)=2x+5$, $x\in\mathbb{R}$. Show that $f$ is one-one and find $f^{-1}$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+<p><strong>One-one.</strong> Suppose $f(x_{1})=f(x_{2})$. Then
+$$2x_{1}+5=2x_{2}+5\ \Longrightarrow\ 2x_{1}=2x_{2}\ \Longrightarrow\ x_{1}=x_{2}.$$
+Hence $f$ is one-one.</p>
+<p><strong>Inverse.</strong> Let $y=2x+5$ and solve for $x$:
+$$2x=y-5\ \Longrightarrow\ x=\frac{y-5}{2}.$$
+Therefore
+$$\boxed{f^{-1}(x)=\frac{x-5}{2}}.$$
+Check: $f(f^{-1}(x))=2\cdot\dfrac{x-5}{2}+5=x$ and $f^{-1}(f(x))=\dfrac{(2x+5)-5}{2}=x$. $\checkmark$ <span class="ans">$\blacksquare$</span>
+</p>
+</div>
+</section>
+
+<!-- ===================== QUESTION 9 ===================== -->
+<section class="q" id="q9">
+<h2>Question 9 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Let $f(x)=\dfrac{1}{x-2}$. Show that
+$$\lim_{x\to a}\frac{f(x)-f(a)}{x-a}=\frac{-1}{(a-2)^{2}}.$$
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+$$\frac{f(x)-f(a)}{x-a}=\frac{\dfrac{1}{x-2}-\dfrac{1}{a-2}}{x-a}=\frac{\dfrac{(a-2)-(x-2)}{(x-2)(a-2)}}{x-a}=\frac{\dfrac{a-x}{(x-2)(a-2)}}{x-a}$$
+$$=\frac{-(x-a)}{(x-a)(x-2)(a-2)}=-\frac{1}{(x-2)(a-2)}.$$
+Taking the limit as $x\to a$,
+$$\boxed{\lim_{x\to a}\frac{f(x)-f(a)}{x-a}=-\frac{1}{(a-2)^{2}}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 11 ===================== -->
+<section class="q" id="q11">
+<h2>Question 11 <span class="tag">All Groups</span></h2>
+<p>Differentiate each of the following with respect to $x$.</p>
+
+<h3>(a) $y=3\tan x+2\cos x-e^{x}+5$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+$$\boxed{\frac{dy}{dx}=3\sec^{2}x-2\sin x-e^{x}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(b) $y=(3x^{2}+4x-5)^{3}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+By the chain rule,
+$$\frac{dy}{dx}=3(3x^{2}+4x-5)^{2}\cdot(6x+4),$$
+$$\boxed{\frac{dy}{dx}=6(3x+2)(3x^{2}+4x-5)^{2}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(c) $y=\ln\!\left(\dfrac{x^{2}+1}{x^{2}-1}\right)=\ln(x^{2}+1)-\ln(x^{2}-1)$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+$$\frac{dy}{dx}=\frac{2x}{x^{2}+1}-\frac{2x}{x^{2}-1}=2x\cdot\frac{(x^{2}-1)-(x^{2}+1)}{(x^{2}+1)(x^{2}-1)},$$
+$$\boxed{\frac{dy}{dx}=\frac{-4x}{(x^{2}+1)(x^{2}-1)}=\frac{-4x}{x^{4}-1}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(d) $y=\arctan\!\left(\dfrac{3a^{2}x-x^{3}}{a(a^{2}-3x^{2})}\right)$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Set $x=a\tan\theta$. Then
+$$\frac{3a^{2}x-x^{3}}{a(a^{2}-3x^{2})}=\frac{3a^{3}\tan\theta-a^{3}\tan^{3}\theta}{a\bigl(a^{2}-3a^{2}\tan^{2}\theta\bigr)}=\frac{3\tan\theta-\tan^{3}\theta}{1-3\tan^{2}\theta}=\tan 3\theta.$$
+So $y=\arctan(\tan 3\theta)=3\theta=3\arctan\!\left(\dfrac{x}{a}\right)$, and hence
+$$\frac{dy}{dx}=3\cdot\frac{1/a}{1+(x/a)^{2}}=\frac{3a}{a^{2}+x^{2}},$$
+$$\boxed{\frac{dy}{dx}=\frac{3a}{a^{2}+x^{2}}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(e) $y=\arcsin\!\left(\dfrac{b+a\sin x}{a+b\sin x}\right)$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Let $u=\dfrac{b+a\sin x}{a+b\sin x}$. Then
+$$u'=\frac{a\cos x\,(a+b\sin x)-(b+a\sin x)\,b\cos x}{(a+b\sin x)^{2}}=\frac{(a^{2}-b^{2})\cos x}{(a+b\sin x)^{2}}.$$
+Also,
+$$1-u^{2}=\frac{(a+b\sin x)^{2}-(b+a\sin x)^{2}}{(a+b\sin x)^{2}}=\frac{(a^{2}-b^{2})\cos^{2}x}{(a+b\sin x)^{2}}.$$
+Thus, on the principal branch (where $a+b\sin x&gt;0$ and $\cos x&gt;0$),
+$$\boxed{\frac{dy}{dx}=\frac{\sqrt{a^{2}-b^{2}}}{a+b\sin x}}$$
+(in general the sign depends on the branch of $\arcsin$). <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(f) $f(x)=x^{x}+a^{x}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Write $x^{x}=e^{x\ln x}$:
+$$\frac{d}{dx}x^{x}=x^{x}(\ln x+1),\qquad \frac{d}{dx}a^{x}=a^{x}\ln a,$$
+$$\boxed{f'(x)=x^{x}(\ln x+1)+a^{x}\ln a}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(g) $f(x)=x^{\sin x}+(\sin x)^{x}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+For $u=x^{\sin x}=e^{\sin x\,\ln x}$:
+$$u'=x^{\sin x}\left(\cos x\,\ln x+\frac{\sin x}{x}\right).$$
+For $v=(\sin x)^{x}=e^{x\ln(\sin x)}$:
+$$v'=(\sin x)^{x}\bigl(\ln(\sin x)+x\cot x\bigr).$$
+$$\boxed{f'(x)=x^{\sin x}\left(\cos x\,\ln x+\frac{\sin x}{x}\right)+(\sin x)^{x}\bigl(\ln(\sin x)+x\cot x\bigr)}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(h) $f(x)=x^{x}+\sin(\ln x)$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+$$\boxed{f'(x)=x^{x}(\ln x+1)+\frac{\cos(\ln x)}{x}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 12 ===================== -->
+<section class="q" id="q12">
+<h2>Question 12 <span class="tag even">Even Groups</span></h2>
+<p>Find $\dfrac{dy}{dx}$ by implicit differentiation.</p>
+
+<h3>(a) $x^{3}+y^{3}=3axy$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Differentiating term by term,
+$$3x^{2}+3y^{2}\frac{dy}{dx}=3a\left(y+x\frac{dy}{dx}\right),$$
+$$x^{2}+y^{2}\frac{dy}{dx}=ay+ax\frac{dy}{dx},$$
+$$\frac{dy}{dx}\bigl(y^{2}-ax\bigr)=ay-x^{2},$$
+$$\boxed{\frac{dy}{dx}=\frac{ay-x^{2}}{y^{2}-ax}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(b) $x^{y}\,y^{x}=k$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Taking natural logarithms,
+$$y\ln x+x\ln y=\ln k.$$
+Differentiating implicitly,
+$$y'\ln x+\frac{y}{x}+\ln y+x\,\frac{y'}{y}=0,$$
+$$y'\left(\ln x+\frac{x}{y}\right)=-\left(\ln y+\frac{y}{x}\right),$$
+$$\boxed{\frac{dy}{dx}=-\frac{\ln y+\dfrac{y}{x}}{\ln x+\dfrac{x}{y}}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 14 ===================== -->
+<section class="q" id="q14">
+<h2>Question 14 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+If $y=\left(\dfrac{1+x}{1-x}\right)^{r}$, prove that $\left(1-x^{2}\right)\dfrac{dy}{dx}=2ry$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Take logarithms:
+$$\ln y=r\bigl[\ln(1+x)-\ln(1-x)\bigr].$$
+Differentiating with respect to $x$,
+$$\frac{1}{y}\frac{dy}{dx}=r\left(\frac{1}{1+x}+\frac{1}{1-x}\right)=r\cdot\frac{(1-x)+(1+x)}{(1+x)(1-x)}=\frac{2r}{1-x^{2}}.$$
+Multiplying through by $y(1-x^{2})$,
+$$\boxed{(1-x^{2})\frac{dy}{dx}=2ry}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 16 ===================== -->
+<section class="q" id="q16">
+<h2>Question 16 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Let $y=\arctan\!\left(\dfrac{\sqrt{1+x^{2}}-1}{x}\right)$ and $z=\arctan x$. Find $\dfrac{dy}{dz}$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Set $x=\tan\theta$, so $\theta=\arctan x=z$. Then $\sqrt{1+x^{2}}=\sec\theta$ and
+$$\frac{\sqrt{1+x^{2}}-1}{x}=\frac{\sec\theta-1}{\tan\theta}=\frac{1-\cos\theta}{\sin\theta}=\tan\frac{\theta}{2}.$$
+Thus
+$$y=\arctan\!\left(\tan\frac{\theta}{2}\right)=\frac{\theta}{2}=\frac{z}{2},$$
+so
+$$\boxed{\frac{dy}{dz}=\frac{1}{2}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 18 ===================== -->
+<section class="q" id="q18">
+<h2>Question 18 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Show that Rolle's theorem applies to $f(x)=x^{3}-3x^{2}+2$ on $[0,3]$ and find all values of $c$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+<ul class="tight">
+  <li>$f$ is a polynomial, hence continuous on $[0,3]$ and differentiable on $(0,3)$.</li>
+  <li>$f(0)=2$ and $f(3)=27-27+2=2$, so $f(0)=f(3)$.</li>
+</ul>
+Thus Rolle's theorem applies. Now
+$$f'(x)=3x^{2}-6x=3x(x-2)=0 \quad\Longrightarrow\quad x=0\ \text{or}\ x=2.$$
+Only $c=2$ lies in the open interval $(0,3)$.
+$$\boxed{c=2}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 20 ===================== -->
+<section class="q" id="q20">
+<h2>Question 20 <span class="tag">All Groups</span></h2>
+<p>Evaluate each limit.</p>
+
+<h3>(a) $\displaystyle\lim_{x\to\infty}\frac{5^{x+1}-3^{x+1}}{5^{x+2}+4^{x}}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Divide numerator and denominator by $5^{x}$:
+$$\frac{5\cdot 5^{x}-3\cdot 3^{x}}{25\cdot 5^{x}+4^{x}}=\frac{5-3\left(\frac{3}{5}\right)^{x}}{25+\left(\frac{4}{5}\right)^{x}}\ \longrightarrow\ \frac{5-0}{25+0}=\frac{1}{5}.$$
+$$\boxed{\frac{1}{5}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(b) $\displaystyle\lim_{x\to 0}\left(\frac{1+\tan x}{1+\sin x}\right)^{\frac{1}{\sin x}}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+This has the indeterminate form $1^{\infty}$. Write
+$$L=\exp\left[\lim_{x\to 0}\frac{\ln(1+\tan x)-\ln(1+\sin x)}{\sin x}\right].$$
+Using $\ln(1+u)\sim u$ as $u\to 0$, the exponent tends to
+$$\lim_{x\to 0}\frac{\tan x-\sin x}{\sin x}=\lim_{x\to 0}\left(\frac{1}{\cos x}-1\right)=1-1=0.$$
+Therefore $L=e^{0}=1$.
+$$\boxed{1}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(c) $\displaystyle\lim_{x\to\infty}\left(e^{2x}+3x\right)^{\frac{1}{x}}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+$$L=\exp\left[\lim_{x\to\infty}\frac{\ln(e^{2x}+3x)}{x}\right].$$
+Factor out $e^{2x}$: $\ln(e^{2x}+3x)=2x+\ln\!\bigl(1+3xe^{-2x}\bigr)$. Since $3xe^{-2x}\to 0$ as $x\to\infty$,
+$$\lim_{x\to\infty}\frac{2x+\ln(1+3xe^{-2x})}{x}=2+0=2.$$
+Thus $L=e^{2}$.
+$$\boxed{e^{2}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+
+<h3>(d) $\displaystyle\lim_{x\to\infty}\left(\frac{x+4}{x+1}\right)^{3x}$</h3>
+<div class="solution"><span class="lbl">Solution</span>
+Rewrite the base as
+$$\frac{x+4}{x+1}=1+\frac{3}{x+1}.$$
+Then
+$$\ln L=\lim_{x\to\infty}3x\ln\left(1+\frac{3}{x+1}\right)=\lim_{x\to\infty}3x\cdot\frac{3}{x+1}=\lim_{x\to\infty}\frac{9x}{x+1}=9.$$
+Hence $L=e^{9}$.
+$$\boxed{e^{9}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 21 ===================== -->
+<section class="q" id="q21">
+<h2>Question 21 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Find the maximum and minimum values of $f(x)=2x^{3}-15x^{2}+36x$ on $[1,5]$ and determine where they occur.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+$$f'(x)=6x^{2}-30x+36=6(x^{2}-5x+6)=6(x-2)(x-3).$$
+The critical points $x=2$ and $x=3$ both lie in $[1,5]$. Evaluating $f$ at the endpoints and critical points:
+$$f(1)=2-15+36=23,\qquad f(2)=16-60+72=28,$$
+$$f(3)=54-135+108=27,\qquad f(5)=250-375+180=55.$$
+Therefore
+$$\boxed{\text{Maximum value }=55\text{ at }x=5},\qquad \boxed{\text{Minimum value }=23\text{ at }x=1}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 22 ===================== -->
+<section class="q" id="q22">
+<h2>Question 22 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Analyze the function $f(x)=\dfrac{4x}{x^{2}+1}$ completely: domain, range, symmetry, intercepts, limits and asymptotes, first derivative and monotonicity, critical points, local extrema, inflection points, and sketch the graph.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+
+<p><strong>Domain.</strong> Since $x^{2}+1&gt;0$ for all real $x$,
+$$\boxed{\text{Domain}=\mathbb{R}}$$</p>
+
+<p><strong>Symmetry.</strong> $f(-x)=\dfrac{-4x}{x^{2}+1}=-f(x)$, so $f$ is <strong>odd</strong> (symmetric about the origin).</p>
+
+<p><strong>Intercepts.</strong> $f(0)=0$, so $(0,0)$ is the only intercept.</p>
+
+<p><strong>Limits and asymptotes.</strong>
+$$\lim_{x\to\pm\infty}\frac{4x}{x^{2}+1}=0,$$
+so $y=0$ is a horizontal asymptote. There are no vertical asymptotes and no oblique asymptote.</p>
+
+<p><strong>First derivative and monotonicity.</strong>
+$$f'(x)=\frac{4(x^{2}+1)-4x(2x)}{(x^{2}+1)^{2}}=\frac{4(1-x^{2})}{(x^{2}+1)^{2}}.$$
+Critical points: $f'(x)=0 \Rightarrow x=\pm 1$.
+<ul class="tight">
+  <li>$x&lt;-1$: $f'(x)&lt;0$ — decreasing</li>
+  <li>$-1&lt;x&lt;1$: $f'(x)&gt;0$ — increasing</li>
+  <li>$x&gt;1$: $f'(x)&lt;0$ — decreasing</li>
+</ul>
+</p>
+
+<p><strong>Local extrema.</strong>
+$$f(-1)=\frac{-4}{2}=-2 \quad\text{(local minimum)},\qquad f(1)=\frac{4}{2}=2 \quad\text{(local maximum)}.$$</p>
+
+<p><strong>Second derivative and inflection points.</strong>
+$$f''(x)=\frac{8x(x^{2}-3)}{(x^{2}+1)^{3}}.$$
+$f''(x)=0 \Rightarrow x=0,\ \pm\sqrt{3}$. The sign of $f''$ on each subinterval:
+<ul class="tight">
+  <li>$x&lt;-\sqrt{3}$: $f''&lt;0$ — concave down</li>
+  <li>$-\sqrt{3}&lt;x&lt;0$: $f''&gt;0$ — concave up</li>
+  <li>$0&lt;x&lt;\sqrt{3}$: $f''&lt;0$ — concave down</li>
+  <li>$x&gt;\sqrt{3}$: $f''&gt;0$ — concave up</li>
+</ul>
+Inflection points: $\bigl(-\sqrt{3},-\sqrt{3}\bigr)$, $(0,0)$, $\bigl(\sqrt{3},\sqrt{3}\bigr)$.</p>
+
+<p><strong>Range.</strong> The only local minimum is $-2$, the only local maximum is $2$, and $\lim_{x\to\pm\infty}f(x)=0$, so
+$$\boxed{\text{Range}=[-2,\,2]}$$</p>
+
+<p><strong>Sketch.</strong> The curve passes through the origin (an inflection point there), rises to the maximum $(1,2)$, then falls toward the horizontal asymptote $y=0$ as $x\to\infty$. By odd symmetry it falls to the minimum $(-1,-2)$ and rises toward $y=0$ as $x\to-\infty$. It is concave up on $(-\sqrt{3},0)\cup(\sqrt{3},\infty)$ and concave down on $(-\infty,-\sqrt{3})\cup(0,\sqrt{3})$.</p>
+
+<table class="sign">
+<thead><tr><th>$x$</th><th>$(-\infty,-\sqrt{3})$</th><th>$-\sqrt{3}$</th><th>$(-\sqrt{3},-1)$</th><th>$-1$</th><th>$(-1,0)$</th><th>$0$</th><th>$(0,1)$</th><th>$1$</th><th>$(1,\sqrt{3})$</th><th>$\sqrt{3}$</th><th>$(\sqrt{3},\infty)$</th></tr></thead>
+<tbody>
+<tr><th>$f''$</th><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+<tr><th>$f'$</th><td>$-$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$+$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$-$</td><td>$-$</td></tr>
+<tr><th>$f$</th><td>$\searrow$ cd</td><td>IP</td><td>$\searrow$ cu</td><td>min $(-1,-2)$</td><td>$\nearrow$ cu</td><td>IP $(0,0)$</td><td>$\nearrow$ cd</td><td>max $(1,2)$</td><td>$\searrow$ cd</td><td>IP</td><td>$\searrow$ cu</td></tr>
+</tbody>
+</table>
+<p class="note">cd = concave down, cu = concave up, IP = inflection point.</p>
+<span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 24 ===================== -->
+<section class="q" id="q24">
+<h2>Question 24 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Show that $f(x)=x^{x}$ is minimum at $x=\dfrac{1}{e}$ (for $x&gt;0$).
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Write
+$$f(x)=x^{x}=e^{x\ln x}.$$
+Then
+$$f'(x)=x^{x}(\ln x+1).$$
+Setting $f'(x)=0$: since $x^{x}&gt;0$,
+$$\ln x+1=0 \quad\Longrightarrow\quad \ln x=-1 \quad\Longrightarrow\quad x=e^{-1}=\frac{1}{e}.$$
+Differentiating again,
+$$f''(x)=x^{x}\left[(\ln x+1)^{2}+\frac{1}{x}\right].$$
+At $x=\dfrac{1}{e}$,
+$$f''\!\left(\tfrac{1}{e}\right)=\left(\tfrac{1}{e}\right)^{1/e}\bigl[0+e\bigr]&gt;0.$$
+Hence $x=\dfrac{1}{e}$ is a local minimum. Moreover $f'(x)&lt;0$ for $0&lt;x&lt;\dfrac{1}{e}$ and $f'(x)&gt;0$ for $x&gt;\dfrac{1}{e}$, so it is in fact the global minimum on $(0,\infty)$.
+$$\boxed{x=\tfrac{1}{e}\ \text{is the point of minimum of }x^{x}},\qquad \text{minimum value }=\left(\tfrac{1}{e}\right)^{1/e}=e^{-1/e}.$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 26 ===================== -->
+<section class="q" id="q26">
+<h2>Question 26 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Evaluate $\displaystyle\lim_{x\to 0}\left(\dfrac{1}{x^{2}}-\dfrac{1}{\sin^{2}x}\right)$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Combine the fractions:
+$$\frac{1}{x^{2}}-\frac{1}{\sin^{2}x}=\frac{\sin^{2}x-x^{2}}{x^{2}\sin^{2}x}.$$
+From the Taylor expansion $\sin x=x-\dfrac{x^{3}}{6}+\dfrac{x^{5}}{120}-\cdots$,
+$$\sin^{2}x=x^{2}-\frac{x^{4}}{3}+O(x^{6}),$$
+so
+$$\sin^{2}x-x^{2}=-\frac{x^{4}}{3}+O(x^{6}),\qquad x^{2}\sin^{2}x=x^{4}+O(x^{6}).$$
+Therefore
+$$\frac{\sin^{2}x-x^{2}}{x^{2}\sin^{2}x}=\frac{-\dfrac{x^{4}}{3}+O(x^{6})}{x^{4}+O(x^{6})}\ \longrightarrow\ -\frac{1}{3}.$$
+$$\boxed{-\frac{1}{3}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 28 ===================== -->
+<section class="q" id="q28">
+<h2>Question 28 <span class="tag">All Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Find the angle between the curves $y=2x$ and $x^{3}+y^{3}=6xy$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+Substitute $y=2x$ into the second curve:
+$$x^{3}+8x^{3}=6x(2x) \quad\Longrightarrow\quad 9x^{3}=12x^{2} \quad\Longrightarrow\quad x^{2}(9x-12)=0.$$
+So $x=0$ or $x=\dfrac{4}{3}$. The non-trivial intersection point is $\left(\dfrac{4}{3},\dfrac{8}{3}\right)$.
+
+<strong>Slope of $y=2x$:</strong> $m_{1}=2$.
+
+<strong>Slope of $x^{3}+y^{3}=6xy$:</strong> Differentiating implicitly,
+$$3x^{2}+3y^{2}y'=6y+6xy' \quad\Longrightarrow\quad y'=\frac{2y-x^{2}}{y^{2}-2x}.$$
+At $\left(\dfrac{4}{3},\dfrac{8}{3}\right)$,
+$$m_{2}=\frac{2\cdot\dfrac{8}{3}-\dfrac{16}{9}}{\dfrac{64}{9}-\dfrac{8}{3}}=\frac{\dfrac{16}{3}-\dfrac{16}{9}}{\dfrac{64}{9}-\dfrac{24}{9}}=\frac{\dfrac{48-16}{9}}{\dfrac{40}{9}}=\frac{32}{40}=\frac{4}{5}.$$
+If $\theta$ is the angle between the curves,
+$$\tan\theta=\left|\frac{m_{1}-m_{2}}{1+m_{1}m_{2}}\right|=\left|\frac{2-\dfrac{4}{5}}{1+2\cdot\dfrac{4}{5}}\right|=\frac{\dfrac{6}{5}}{\dfrac{13}{5}}=\frac{6}{13}.$$
+$$\boxed{\theta=\arctan\!\left(\frac{6}{13}\right)\approx 24.78^{\circ}}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 29 ===================== -->
+<section class="q" id="q29">
+<h2>Question 29 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+Find the equation of the tangent to the curve
+$$x=2a\cos\theta-a\cos 2\theta,\qquad y=2a\sin\theta-a\sin 2\theta$$
+at $\theta=\dfrac{\pi}{2}$.
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+$$\frac{dx}{d\theta}=-2a\sin\theta+2a\sin 2\theta,\qquad \frac{dy}{d\theta}=2a\cos\theta-2a\cos 2\theta.$$
+At $\theta=\dfrac{\pi}{2}$:
+$$x=2a\cos\frac{\pi}{2}-a\cos\pi=0-(-a)=a,\qquad y=2a\sin\frac{\pi}{2}-a\sin\pi=2a-0=2a,$$
+so the point of contact is $(a,2a)$. Also
+$$\left.\frac{dx}{d\theta}\right|_{\pi/2}=-2a,\qquad \left.\frac{dy}{d\theta}\right|_{\pi/2}=2a,$$
+hence
+$$\frac{dy}{dx}=\frac{dy/d\theta}{dx/d\theta}=\frac{2a}{-2a}=-1.$$
+The tangent through $(a,2a)$ with slope $-1$ is
+$$y-2a=-(x-a)\ \Longrightarrow\ y=-x+3a.$$
+$$\boxed{y=-x+3a\quad\text{or equivalently}\quad x+y=3a}$$ <span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<!-- ===================== QUESTION 31 ===================== -->
+<section class="q" id="q31">
+<h2>Question 31 <span class="tag even">Even Groups</span></h2>
+<div class="problem"><span class="lbl">Problem</span>
+The response time (in ms) of a web server using $n$ threads is
+$$T(n)=\frac{200}{n}+2n+10,\qquad n&gt;0.$$
+</div>
+<div class="solution"><span class="lbl">Solution</span>
+
+<h3>(a) Minimize $T(n)$</h3>
+$$T'(n)=-\frac{200}{n^{2}}+2.$$
+Setting $T'(n)=0$:
+$$\frac{200}{n^{2}}=2 \quad\Longrightarrow\quad n^{2}=100 \quad\Longrightarrow\quad n=10\quad(n&gt;0).$$
+The second derivative is
+$$T''(n)=\frac{400}{n^{3}}&gt;0\quad\text{for all }n&gt;0,$$
+so $T$ is convex on $(0,\infty)$ and $n=10$ gives the global minimum:
+$$\boxed{n=10\text{ threads minimizes the response time}},\qquad T(10)=\frac{200}{10}+20+10=50\text{ ms}.$$ <span class="ans">$\blacksquare$</span>
+
+<h3>(b) Limits</h3>
+$$\lim_{n\to 0^{+}}T(n)=+\infty$$
+because $\dfrac{200}{n}\to+\infty$: with too few threads the server is overwhelmed by queueing and contention, so the response time grows without bound.
+$$\lim_{n\to\infty}T(n)=+\infty$$
+because $2n\to\infty$: too many threads introduce excessive overhead (context switching, scheduling), so the response time again grows without bound. <span class="ans">$\blacksquare$</span>
+
+<h3>(c) Test the claim "doubling the threads always halves the response time"</h3>
+$$T(5)=\frac{200}{5}+10+10=60,\qquad T(10)=\frac{200}{10}+20+10=50,\qquad T(20)=\frac{200}{20}+40+10=60.$$
+Doubling from $5$ to $10$ threads reduces the response from $60$ ms to $50$ ms — not halved. Doubling from $10$ to $20$ threads <em>increases</em> it from $50$ ms to $60$ ms. The claim is therefore false: the optimum is $n=10$, and beyond it additional threads make performance worse. <span class="ans">$\blacksquare$</span>
+
+<h3>(d) Bisection on the sign of $T'(n)$</h3>
+Recall $T'(n)=2-\dfrac{200}{n^{2}}$, which is strictly increasing on $(0,\infty)$ with its unique zero at $n=10$. Start with the bracket $[1,64]$.
+
+<p><strong>Iteration 1.</strong> Midpoint $m_{1}=\dfrac{1+64}{2}=32.5$.
+$$T'(32.5)=2-\frac{200}{32.5^{2}}=2-\frac{200}{1056.25}\approx 1.811&gt;0.$$
+Since $T'$ is positive, the minimum lies to the left: new interval $[1,\,32.5]$.</p>
+
+<p><strong>Iteration 2.</strong> Midpoint $m_{2}=\dfrac{1+32.5}{2}=16.75$.
+$$T'(16.75)=2-\frac{200}{16.75^{2}}=2-\frac{200}{280.5625}\approx 1.287&gt;0.$$
+New interval $[1,\,16.75]$.</p>
+
+<p><strong>Iteration 3.</strong> Midpoint $m_{3}=\dfrac{1+16.75}{2}=8.875$.
+$$T'(8.875)=2-\frac{200}{8.875^{2}}=2-\frac{200}{78.7656}\approx -0.539&lt;0.$$
+Since $T'$ is negative, the minimum lies to the right: new interval $[8.875,\,16.75]$.</p>
+
+After three iterations the minimizer is bracketed by
+$$\boxed{[\,8.875,\;16.75\,]}$$ <span class="ans">$\blacksquare$</span>
+
+<h3>(e) Pseudocode for the bisection method</h3>
+<pre class="code"><code>// Bisection on the sign of T'(n); T' is increasing with a unique zero.
+// Invariant: T'(lo) &lt; 0 &lt; T'(hi), so the minimizer stays inside [lo, hi].
+
+lo ← 1
+hi ← 64
+
+for i = 1 to 3 do
+    mid ← (lo + hi) / 2
+    if T'(mid) &gt; 0 then        // function increasing → min is to the left
+        hi ← mid
+    else                        // T'(mid) &lt; 0 → min is to the right
+        lo ← mid
+    end if
+end for
+
+return [lo, hi]                 // interval containing n = 10</code></pre>
+<p class="note">Trace: $[1,64]\to[1,32.5]\to[1,16.75]\to[8.875,16.75]$, matching part (d). Continuing the loop converges to $n=10$.</p>
+<span class="ans">$\blacksquare$</span>
+</div>
+</section>
+
+<footer style="text-align:center;color:var(--muted);font-size:12px;margin-top:32px">
+  MA80343 · Calculus and Differential Equations · Assignment 1 Solutions
+</footer>
+
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false},
+      {left: '$', right: '$', display: false}
+    ],
+    throwOnError: false
+  });
+});
+</script>
+</body>
+</html>
