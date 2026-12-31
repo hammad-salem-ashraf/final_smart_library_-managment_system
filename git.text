@@ -1,0 +1,17 @@
+Using the VS Code terminal
+You can also do everything using three Git commands.
+
+Open the VS Code terminal:
+
+Then run these commands one by one:
+
+1. Check modified files
+git status
+2. Add all modified files
+git add .
+3. Commit your changes
+git commit -m "Updated project files"
+
+4. Upload to GitHub
+git push
+<badge color="success">Done</badge> Your updated code is now uploaded to GitHub.
